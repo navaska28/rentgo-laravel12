@@ -21,6 +21,7 @@
 /storage/*.key
 /storage/pail
 /vendor
+/stitch_rentgo_vehicle_rental_system
 _ide_helper.php
 Homestead.json
 Homestead.yaml
